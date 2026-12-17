@@ -1,0 +1,4 @@
+[submodule "Repo2"]
+	path = .getref/Repo2
+	url = https://github.com/JebeshanTPF/repo2.git
+	branch = main
